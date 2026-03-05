@@ -1,0 +1,2 @@
+# clippy.toml — project-wide Clippy configuration
+msrv = "1.75"
